@@ -1,4 +1,5 @@
-# lumina-hr
+# 🌟 Lumina HR
+
 **The next-generation AI-first HR platform for modern workplaces.**
 
 Lumina HR is a cutting-edge web application built on the [Internet Computer](https://internetcomputer.org/) blockchain, designed to bring intelligence, warmth, and clarity to employee self-service. With AI-powered assistance woven throughout, Lumina transforms HR from a burden into a delightful experience.
@@ -79,3 +80,89 @@ Full design specifications in [`DESIGN.md`](./DESIGN.md).
 git clone https://github.com/ashokaurovindomohanty-hub/lumina-hr.git
 cd lumina-hr
 pnpm install --prefer-offline
+```
+
+### Start Frontend (Dev)
+
+```bash
+cd src/frontend
+pnpm dev          # http://localhost:5173
+```
+
+### Build Backend
+
+```bash
+cd src/backend
+mops check --fix
+mops build
+```
+
+### Generate Bindings
+
+```bash
+pnpm bindgen      # From root
+```
+
+---
+
+## 📂 Project Structure
+
+```
+lumina-hr/
+├── src/
+│   ├── backend/           Motoko canister
+│   │   ├── main.mo
+│   │   ├── lib/           Business logic
+│   │   ├── types/         Type definitions
+│   │   ├── mixins/        API surfaces
+│   │   └── dist/          Compiled WASM
+│   └── frontend/          React + TypeScript
+│       ├── src/
+│       │   ├── components/
+│       │   ├── routes/
+│       │   ├── hooks/
+│       │   └── lib/
+│       └── dist/          Build output
+├── DESIGN.md              Design system
+├── API.md                 Backend reference
+├── CONTRIBUTING.md        Contribution guide
+└── README.md              This file
+```
+
+---
+
+## 📖 Documentation
+
+- [`DESIGN.md`](./DESIGN.md) — Design system, tokens, components
+- [`API.md`](./API.md) — Backend API reference (20+ endpoints)
+- [`CONTRIBUTING.md`](./CONTRIBUTING.md) — How to contribute
+- [`docs/GETTING_STARTED.md`](./docs/GETTING_STARTED.md) — Detailed setup guide
+
+---
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/my-feature`)
+3. Commit with clear messages
+4. Run tests (`pnpm test`)
+5. Push and open a PR
+
+See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for details.
+
+---
+
+## 📄 License
+
+MIT License — see [`LICENSE`](./LICENSE) for details.
+
+---
+
+## 📞 Support
+
+- **Issues:** [GitHub Issues](https://github.com/ashokaurovindomohanty-hub/lumina-hr/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/ashokaurovindomohanty-hub/lumina-hr/discussions)
+
+---
+
+**Made with ❤️ for modern HR teams.**
